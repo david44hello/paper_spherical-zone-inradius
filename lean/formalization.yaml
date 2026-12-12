@@ -1,0 +1,130 @@
+version: "v0.4"
+project:
+  name: "The spherical zone–inradius inequality for up to four zones or at most two antipodal pairs of complementary components"
+  description: >-
+    On the unit sphere in Euclidean space of dimension d ≥ 2, take n ≥ 1 closed
+    equatorial zones with unit poles uᵢ and angular half-widths 0 < βᵢ ≤ π/2.
+    Zone i consists of points x with |uᵢ · x| ≤ sin βᵢ. The complement of the
+    union has finitely many connected components. The sum of the full widths
+    2βᵢ and the inradii of all complementary components is at least π in either
+    of two cases. The first allows up to four zones with any number of components.
+    The second allows any number of zones with at most four components, including
+    zero. These are the two ranges of Theorem 1.1. The general conjecture remains open.
+  authors:
+    - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+    - Dave Goel
+classification:
+  arxiv: [math.MG]
+  msc2020: ["52C17", "52C35"]
+sources:
+  - title: "The spherical zone–inradius conjecture holds for up to four zones"
+    authors: [Dave Goel]
+    id: "10.5281/zenodo.25108766"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25108766"
+    relationship: formalizes
+    note: "Theorem 1.1, page 1, equation (1) and the sentence that follows it. Version 1.00 is archived at https://doi.org/10.5281/zenodo.25108767."
+  - title: "On separability in discrete geometry"
+    authors: ["Károly Bezdek", "Zsolt Lángi"]
+    id: "arXiv:2407.20169v2"
+    type: paper
+    location: "https://arxiv.org/abs/2407.20169v2"
+    relationship: background
+    note: "Section 2.3, Conjecture 2 gives the bound π with full widths and all component inradii for d > 2. Theorem 1.1 also treats the circle."
+  - title: "A cap covering theorem"
+    authors: ["Alexandr Polyanskii"]
+    contributors:
+      - name: "Maxim Didid"
+        role: problem-proposer
+    id: "arXiv:2006.02192v2"
+    type: paper
+    location: "https://arxiv.org/abs/2006.02192v2"
+    relationship: background
+    note: >-
+      Page 5 credits Didid before Conjecture 8. That version prints 2π, which
+      one zone already contradicts. The bound here is π. The paper uses ideas
+      from the merging argument and the translated balls in the proof of Theorem 5.
+  - title: "Proof of László Fejes Tóth’s zone conjecture"
+    authors: ["Zilin Jiang", "Alexandr Polyanskii"]
+    id: "10.1007/s00039-017-0427-6"
+    type: paper
+    location: "https://doi.org/10.1007/s00039-017-0427-6"
+    relationship: independently-proves
+    note: >-
+      The case of zero complementary components recovers the covering lower
+      bound in Theorem 1 for positive widths as a consequence of the second
+      comparison. The equality characterization lies outside the comparison.
+  - title: "Exploring a Planet"
+    authors: ["L. Fejes Tóth"]
+    id: "10.1080/00029890.1973.11993441"
+    type: paper
+    location: "https://doi.org/10.1080/00029890.1973.11993441"
+    relationship: background
+    note: "The earlier covering question for equal widths."
+  - title: "Covering Large Balls with Convex Sets in Spherical Space"
+    authors: ["Károly Bezdek", "Rolf Schneider"]
+    id: "arXiv:1110.4316"
+    type: paper
+    location: "https://arxiv.org/abs/1110.4316"
+    relationship: background
+    note: "Context for the zero-width case. Both compared results require strictly positive half-widths."
+status:
+  completeness: complete
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  scope: >-
+    The comparison covers both ranges of Theorem 1.1. No external theorem
+    is assumed. The case of five or more zones with at least three antipodal
+    pairs of complementary components lies outside these two results.
+    The proof library and RegistrySolution contain no proof placeholders.
+    RegistryChallenge contains two intentional placeholders for comparison.
+automation:
+  methods:
+    - method: agent
+      tool_setup: >-
+        Under the author's direction, OpenAI Codex wrote the Lean 4.35.0
+        definitions and proofs using Mathlib. Anthropic Claude supplied a
+        preliminary analysis of the public paper, including ideas for the
+        contact and matching arguments. A separate OpenAI Codex session
+        checked statements, proposed alternative arguments and audited the
+        resulting Lean code. The proof writers implemented those arguments.
+fidelity:
+  divergences: >-
+    The paper sums half-widths and one inradius per antipodal pair with lower
+    bound π/2. Lean doubles the inequality. Antipodal components are distinct
+    and have equal inradii. Each inradius is the supremum of the radii of open
+    spherical balls contained in that component. The two-pair proof uses the
+    geometry of the active centers directly. The four-zone proof stays in the
+    given dimension and uses a different choice among minimizing configurations.
+review:
+  status: agent-reviewed
+  reviewers:
+    - OpenAI Codex
+  notes: >-
+    A separate session compared both geometric theorem statements and their
+    definitions with the paper before and after proof development. It checked
+    the proof dependencies and the roles of the hypotheses. Both results
+    built with only the three standard Lean axioms.
+alignment:
+  namespace: SphericalZones
+  statements:
+    - source: >-
+        Theorem 1.1, first range. For 1 ≤ n ≤ 4 closed zones on the unit sphere
+        in R^d with d ≥ 2, unit poles and 0 < βᵢ ≤ π/2, the sum of the half-widths
+        and one inradius per antipodal pair of complementary components is at least π/2.
+      lean: SphericalZones.up_to_four
+      module: RegistryChallenge
+      status: proved
+      note: "Lean proves finiteness and the equivalent full-width inequality with all component inradii and lower bound π. There is no bound on the component count in the hypotheses."
+    - source: >-
+        Theorem 1.1, second range. For any n ≥ 1 closed zones on the unit sphere
+        in R^d with d ≥ 2, unit poles and 0 < βᵢ ≤ π/2, assume at most two
+        antipodal pairs of complementary components. The sum of the half-widths
+        and one inradius per pair is at least π/2.
+      lean: SphericalZones.at_most_two_pairs
+      module: RegistryChallenge
+      status: proved
+      note: "Lean assumes at most four individual components. It proves finiteness and that the full widths plus all component inradii sum to at least π. A covering contributes an empty sum."

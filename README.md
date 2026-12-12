@@ -1,17 +1,22 @@
-# The spherical zone–inradius conjecture holds for up to four zones
+# The spherical zone–inradius inequality
 
-Dave Goel · [ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943)
+For closed equatorial zones on a unit sphere, add all the zone widths and the
+inradii of all connected components left uncovered. The sum is at least π
+when there are one to four zones. It is also at least π for any positive
+number of zones if at most four individual components remain. A covering
+counts as zero components. Both results hold in every ambient dimension
+at least two, for positive angular half-widths at most π/2.
 
-[Read the paper](Goel_Spherical_Zone_Inradius.pdf) · [LaTeX source](Goel_Spherical_Zone_Inradius.tex)
+This repository contains the Lean formalization of both ranges of Theorem 1.1
+in Dave Goel’s [paper](https://doi.org/10.5281/zenodo.25108767).
+The general conjecture remains open.
 
-## Abstract
+## Contents
 
-If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone–inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone.
+- [Lean project and verification instructions](lean/README.md)
+- [Geometric statements for comparison](lean/RegistryChallenge.lean)
+- [Proof guide](lean/WHAT_TO_READ.md)
+- [Source-to-theorem map](lean/CLAIM_MAP.tsv)
+- [Automated preflight workflow](.github/workflows/palomar-preflight.yml)
 
-## Build
-
-Run `latexmk -pdf Goel_Spherical_Zone_Inradius.tex` with a TeX installation that includes AMS-LaTeX and TikZ. The figures are drawn in the source.
-
-## Rights
-
-All rights reserved.
+Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0. See [LICENSE](LICENSE).

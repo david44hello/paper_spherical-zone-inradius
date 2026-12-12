@@ -1,0 +1,137 @@
+tex_lines	module	declaration	role	claim
+32–40	SphericalZones.Statements	SphericalZones.up_to_four	compared	Theorem 1.1, one to four zones and unrestricted component count
+32–40	SphericalZones.Statements	SphericalZones.at_most_two_pairs	compared	Theorem 1.1, any positive number of zones with at most four individual components
+30	SphericalZones.Antipodes	SphericalZones.one_radius	support	One zone leaves the stated angular radius on each side
+30	SphericalZones.Antipodes	SphericalZones.one_total	support	One zone attains equality
+32	SphericalZones.Antipodes	SphericalZones.component_antipode	support	Each component has a distinct opposite with the same inradius
+40	SphericalZones.Enclosure	SphericalZones.covering_width	support	The sum of the full widths of a covering is at least π
+40	SphericalZones.Enclosure	SphericalZones.one_pair_enclosure	support	At most one pair of gaps and a small width sum give an enclosing zone
+40	SphericalZones.ZeroWidth	SphericalZones.closed_chambers_cover	support	The zero-width closed sign chambers cover the sphere
+40	SphericalZones.ZeroWidth	SphericalZones.closed_chamber_radius	support	Each closed chamber has the same radius as its signed open cell
+40	SphericalZones.ZeroWidth	SphericalZones.zero_lower_bound	support	At zero width the signed half-sum is at least π/2 in all dimensions
+40	SphericalZones.ZeroWidth	SphericalZones.circle_zero	support	On the circle the zero-width signed half-sum equals π/2
+90–94	SphericalZones.Cells	SphericalZones.cell_preconnected	support	Normalization of a chord connects each nonempty sign cell
+90–94	SphericalZones.Statements	SphericalZones.cell_components	support	Nonempty signs correspond bijectively to complementary components
+90–94	SphericalZones.Statements	SphericalZones.cap_iff_fits	support	Strict open caps and weak angular allowances agree for positive radii
+90–94	SphericalZones.Statements	SphericalZones.cell_radius	support	Inradii agree with signed radii and positive radii detect the cells
+90–94	SphericalZones.Statements	SphericalZones.sign_bridge	support	Component count, finiteness and equivalence of the two inequalities
+90–94	SphericalZones.Radius	SphericalZones.radius_neg_sign	support	Reversal preserves the signed inradius
+90–94	SphericalZones.Four.Optimum	SphericalZones.Four.exists_best	support	A signed optimum is attained
+90–94	SphericalZones.Four.Optimum	SphericalZones.Four.Best.radius_eq	support	Clipping the optimum at zero gives the radius
+90–94	SphericalZones.Four.Optimum	SphericalZones.Four.Best.perturb	support	Uniform perturbation bound for signed optima
+90–94	SphericalZones.Four.Optimum	SphericalZones.Four.continuousAt_total	support	Continuity at unit poles
+96–106	SphericalZones.Four.Arc	SphericalZones.Four.joining_arc	support	A point on a short arc realizes overlapping angular allowances
+96–106	SphericalZones.Four.Cut	SphericalZones.Four.child_lower_bound	support	Lower bound for a child cut from a prescribed fitting ball
+96–106	SphericalZones.Four.Cut	SphericalZones.Four.cut	support	Lemma 2.1, loss on cutting an inball
+96–106	SphericalZones.Four.Cut	SphericalZones.Four.sum_children	support	Splitting all signs counts each child once
+96–106	SphericalZones.Four.Cut	SphericalZones.Four.delete_zero	support	Removing a zero-width wall cannot increase the total when a wall remains
+108–120	SphericalZones.SignedSums	SphericalZones.merge_identity	support	Trigonometric factorization used for merging
+108–120	SphericalZones.SignedSums	SphericalZones.merge_angle	support	A normalized signed sum supplies the required angular allowances
+108–120	SphericalZones.SignedSums	SphericalZones.exists_merge	support	A minimal strict violation contains at least two walls
+108–120	SphericalZones.Merge	SphericalZones.mergeLift_fits	support	Every new fitting ball also fits the corresponding old sign
+108–120	SphericalZones.Merge	SphericalZones.mergeLift_inj	support	The sign map is injective
+108–120	SphericalZones.Merge	SphericalZones.mergeLift_reverse	support	The sign map commutes with reversal
+108–120	SphericalZones.Merge	SphericalZones.merge_reduction	support	Merging preserves width and cannot increase the count or total
+108–120	SphericalZones.Merge	SphericalZones.merge_pair	support	Touching or overlapping poles can be merged
+122–134	SphericalZones.SignedSums	SphericalZones.MergeFree.center_lt_one	support	The origin lies strictly inside all translated balls
+122–134	SphericalZones.SignedSums	SphericalZones.center_flip	support	Flipping indices subtracts twice their signed sum
+122–134	SphericalZones.Facets	SphericalZones.facet_subset_sum	support	The translated-ball constraints imply the subset inequalities
+122–134	SphericalZones.Facets	SphericalZones.facet_side	support	Every facet satisfies the weak signed singleton constraints
+122–134	SphericalZones.Facets	SphericalZones.facet_fits	support	An inscribed open ball in a facet fits the associated cell
+122–134	SphericalZones.Facets	SphericalZones.facet_center_unique	support	No two different signs with the same center have a nonempty facet
+122–134	SphericalZones.Facets	SphericalZones.Active.center_ne_zero	support	Active centers are nonzero
+122–134	SphericalZones.Facets	SphericalZones.Active.reverse	support	Activity is preserved by reversal
+122–134	SphericalZones.Active	SphericalZones.active_count	support	Active signs are bounded in number by the live signs
+122–134	SphericalZones.Active	SphericalZones.active_exists	support	At least one active sign exists
+122–134	SphericalZones.Active	SphericalZones.active_determines	support	Removing all inactive balls leaves the same intersection
+135–146	SphericalZones.ActiveRank	SphericalZones.active_rank	support	Dimension of the active span is at most the number of live pairs
+135–146	SphericalZones.PlanarExit	SphericalZones.TraceData.next_facet	support	A planar trace exit supplies a cap and the next normal
+135–146	SphericalZones.Walk	SphericalZones.TraceData.jump_cost	support	A corner costs at most twice the sum of changed half-widths
+135–146	SphericalZones.Walk	SphericalZones.TraceData.walk	support	The arc estimate follows by induction on remaining sign changes
+135–146	SphericalZones.ActiveRank	SphericalZones.planar_active_bound	support	Lemma 2.2, planar active centers with no limit on the number of gaps
+135–146	SphericalZones.Plane	SphericalZones.cap_from_plane	support	Testing a half-space on a spanning circle suffices for the full cap
+135–146	SphericalZones.Gram	SphericalZones.opposite_cap	support	Two adjacent constraints imply the opposite constraint in the two-pair case
+135–146	SphericalZones.PairGeometry	SphericalZones.single_radius	support	A single active pair gives the required radius
+135–146	SphericalZones.PairGeometry	SphericalZones.paired_sum	support	The clipped adjacent-cap radii give the required sum
+135–146	SphericalZones.TwoPairs	SphericalZones.few_active	support	Merge-free arrangements with at most four active signs
+135–146	SphericalZones.Statements	SphericalZones.two_pair_bound	support	The signed version of the second range after all mergers
+148–155	SphericalZones.LowRank	SphericalZones.project_fits	support	Projection preserves a positive fitting radius
+148–155	SphericalZones.Compression	SphericalZones.same_gram	support	Equal pole Gram matrices preserve radii, live counts and totals
+148–155	SphericalZones.Compression	SphericalZones.reduce_dimension	support	Compression or embedding to any ambient dimension at least the number of poles
+148–155	SphericalZones.LowRank	SphericalZones.low_rank	support	The inequality holds for poles of rank at most two, including zero widths
+148–155	SphericalZones.Four.Widen	SphericalZones.Four.radius_widen	support	Widening subtracts a common amount with clipping at zero
+148–155	SphericalZones.Four.Widen	SphericalZones.Four.total_widen	support	Affine change up to and including the first loss
+148–155	SphericalZones.Four.Widen	SphericalZones.Four.fewer_live	support	The first loss reduces the live count, allowing ties
+148–155	SphericalZones.Companions	SphericalZones.three_closed	support	At most three zones with nonnegative widths
+148–155	SphericalZones.Companions	SphericalZones.selection	support	A strict failure yields a selected minimum with four walls and six live signs
+148–155	SphericalZones.Companions	SphericalZones.separated	support	At a selected minimum no two walls merge, even at equality
+157–183	SphericalZones.TetraQuad	SphericalZones.Tetra.poles_regular	support	An explicit regular tetrahedron on the unit two-sphere
+157–183	SphericalZones.Tetra	SphericalZones.Tetra.Regular.triangle	support	Optimal triangular clearance at zero width
+157–183	SphericalZones.TetraQuad	SphericalZones.Tetra.Regular.quadrilateral	support	Optimal quadrilateral clearance at zero width
+157–183	SphericalZones.Tetra	SphericalZones.Tetra.angle_identity	support	The triangular angle plus twice the quadrilateral angle equals π/2
+157–183	SphericalZones.TetraSum	SphericalZones.Tetra.Regular.objective	support	Exact sum under equal widening
+157–183	SphericalZones.TetraSum	SphericalZones.Tetra.Regular.count	support	The live pair counts are seven, three and zero at the stated thresholds
+157–183	SphericalZones.TetraSum	SphericalZones.Tetra.Regular.minimum	support	At the triangular threshold the minimum exceeds π/2 and three pairs remain
+184–191	SphericalZones.Four.Contact	SphericalZones.Four.contact_exists	support	An attained nonnegative optimum has a normalized radial certificate
+184–191	SphericalZones.Four.Contact	SphericalZones.Four.Contact.tight	support	Every positive coefficient is on a tight wall
+184–191	SphericalZones.Four.Contact	SphericalZones.Four.Contact.no_improvement	support	The support alone rules out strict improvement
+184–191	SphericalZones.Four.Contact	SphericalZones.Four.Contact.determine	support	The support identifies the center uniquely in the closed ball
+184–191	SphericalZones.Four.Angular	SphericalZones.Four.tangent_unit	support	A tight wall supplies a unit tangent perpendicular to the center
+184–191	SphericalZones.Four.Angular	SphericalZones.Four.angular_exists	support	Existence of normalized angular weights
+184–191	SphericalZones.Four.Angular	SphericalZones.Four.Angular.to_contact	support	Conversion to radial contact with positive sine and cosine factors
+192–218	SphericalZones.Four.Rank	SphericalZones.Four.Selected.dependent	support	Lemma 4.1, dependence at the selected violation
+192–218	SphericalZones.Four.Descent	SphericalZones.Four.Contact.eventually_blocks	support	Strict descent of a contact excludes a nearby trial at the old radius
+192–218	SphericalZones.Four.Matching	SphericalZones.Four.sin_sq_add_super	support	Two-term squared-sine estimate
+192–218	SphericalZones.Four.Matching	SphericalZones.Four.sin_sq_sum_le	support	Finite squared-sine estimate
+192–218	SphericalZones.Four.Matching	SphericalZones.Four.sin_sq_matching	support	Bound for a fractional matching by completion and the Birkhoff theorem
+192–218	SphericalZones.Four.Columns	SphericalZones.Four.no_orthogonal_contacts	support	The normalized column constraints contradict a small sum
+219–221	SphericalZones.Companions	SphericalZones.two_supported	support	Two-wall support yields the bound before imposing any ghost pattern
+222–240	SphericalZones.Four.Midpoint	SphericalZones.Four.angle_midpoint_le	support	Geodesic midpoint bound in a common open hemisphere
+222–240	SphericalZones.Four.Midpoint	SphericalZones.Four.radius_midpoint	support	Midpoint concavity on the live domain
+222–240	SphericalZones.Four.Midpoint	SphericalZones.Four.convex_liveDomain	support	The live width domain is convex
+222–240	SphericalZones.Four.Extreme	SphericalZones.Four.Selected.rigid	support	Rigidity at the squared-width maximizer
+222–240	SphericalZones.Four.Ghosts	SphericalZones.Four.Selected.four_ghost_pairs	support	Four ghost pairs at the chosen extremal minimum
+222–240	SphericalZones.EqualMidpoint	SphericalZones.midpoint_same_center	support	Equality with three separated supporting poles forces the centers to coincide
+222–240	SphericalZones.MinimumSix	SphericalZones.MinimumSix.live_change	support	At least three coordinates share each live sign's change
+222–240	SphericalZones.StableWidth	SphericalZones.MinimumSix.shift_shape	support	The remaining coordinate has zero change
+222–240	SphericalZones.StableWidth	SphericalZones.MinimumSix.four_ghost_pairs	support	Lemma 5.1, at least four ghost pairs at any violating width minimum with three live pairs
+241–257	SphericalZones.Four.Pairs	SphericalZones.Four.Selected.many_feasible	support	At least fourteen oriented signs are feasible
+241–257	SphericalZones.Four.Orientation	SphericalZones.Four.Selected.positive_orientation	support	Reorientation produces a strictly positive pole relation
+241–257	SphericalZones.Four.Circuit	SphericalZones.Four.Circuit.missing	support	The all-positive sign is infeasible
+241–257	SphericalZones.Four.Circuit	SphericalZones.Four.Circuit.feasible	support	All signs except the two constant signs are feasible
+241–257	SphericalZones.Four.Circuit	SphericalZones.Four.Circuit.ghost_shape	support	Every ghost is a singleton sign up to reversal
+241–257	SphericalZones.Four.Circuit	SphericalZones.Four.Circuit.all_ghosts	support	All four singleton signs are ghosts
+241–257	SphericalZones.Four.Signs	SphericalZones.Four.Circuit.face_contact	support	Each singleton ghost has a certificate on the other three walls
+241–257	SphericalZones.Four.Signs	SphericalZones.Four.Circuit.split_live	support	All two-against-two splits are live
+241–257	SphericalZones.Four.Barycentric	SphericalZones.Four.Frame.face_equations	support	The face incidence equations with normalized origin weights
+241–257	SphericalZones.Four.Barycentric	SphericalZones.Four.Frame.inscribed	support	The four ghost centers form an inscribed tetrahedron in their affine span
+241–257	SphericalZones.Four.Barycentric	SphericalZones.Four.Inscribed.half	support	Each origin weight lies below one half
+241–257	SphericalZones.Four.Barycentric	SphericalZones.Four.Frame.negative_slack	support	The remaining wall of each ghost is strictly slack
+241–257	SphericalZones.Four.Barycentric	SphericalZones.Four.Frame.vertex_expansion	support	Reconstruction of a vertex from the face normals
+241–257	SphericalZones.Four.Converse	SphericalZones.Four.Inscribed.converse	support	Converse construction from an inscribed tetrahedron in dimension three
+241–257	SphericalZones.Four.Persistence	SphericalZones.Four.Inscribed.split_live	support	All three splits are live for this construction
+241–257	SphericalZones.Four.Persistence	SphericalZones.Four.Inscribed.regular_witness	support	The explicit regular tetrahedron satisfies the construction hypotheses
+258–289	SphericalZones.Four.Rates	SphericalZones.Four.Contact.upper_rate	support	An upper first-order estimate for a live certificate
+258–289	SphericalZones.Four.Stationarity	SphericalZones.Four.Circuit.singleton_rate	support	Zero upper rate at a singleton ghost
+258–289	SphericalZones.Four.Stationarity	SphericalZones.Four.Selected.stationary	support	Optimality forces stationarity for admissible rates
+258–289	SphericalZones.Four.Uniqueness	SphericalZones.Four.Circuit.unique_contact	support	Uniqueness of the radial certificate at a live center
+258–289	SphericalZones.Companions	SphericalZones.three_tight	support	Lemma 6.1, unique angular weights, three positive entries and one slack wall
+290–308	SphericalZones.Four.Faces	SphericalZones.Four.Frame.inverse	support	Face weights and the face Gram matrix multiply to minus the identity
+290–308	SphericalZones.Four.Opposite	SphericalZones.Four.Frame.opposite	support	Opposite edge weights agree
+290–308	SphericalZones.Four.Opposite	SphericalZones.Four.Frame.triangle	support	The three weights satisfy the triangle bounds needed for deletion
+294–308	SphericalZones.MatchingAngles	SphericalZones.MatchingAngles.sine_relation	support	Three angles summing to π/2 satisfy the sine identity
+294–308	SphericalZones.MatchingAngles	SphericalZones.MatchingAngles.ell_sum	support	The three complementary weights sum to one
+294–308	SphericalZones.MatchingAngles	SphericalZones.MatchingAngles.weight_range	support	The matching weights lie strictly between zero and one
+294–308	SphericalZones.MatchingAngles	SphericalZones.MatchingAngles.weight_ratio	support	The ratio of complementary weight to weight is the indicated sine quotient
+294–308	SphericalZones.MatchingAngles	SphericalZones.MatchingAngles.inverse	support	Inverse formula for the three-matching matrix under the sine relation
+309–325	SphericalZones.Four.Slack	SphericalZones.Four.Frame.supported_restoration	support	A positive supported coefficient forces the strict restoration inequality
+326–352	SphericalZones.Four.Dominated	SphericalZones.Four.Frame.strict_multiplier	support	Strict multiplier for a trial improving the retained walls
+326–352	SphericalZones.Four.Narrow	SphericalZones.Four.SplitData.multiplier	support	Scalar reconstruction of the multiplier bound
+353–374	SphericalZones.Four.Narrow	SphericalZones.Four.narrow_excess	support	The narrowest-wall excess is nonpositive
+353–374	SphericalZones.Companions	SphericalZones.narrow_partner_tight	support	Lemma 7.1, the partner of a narrowest wall is tight
+375–379	SphericalZones.Companions	SphericalZones.narrow_slack	support	A narrowest wall is slack in both indicated splits
+375–379	SphericalZones.Four.Deletion	SphericalZones.Four.Circuit.positive_parent	support	The all-positive parent is controlled by its supported face
+375–379	SphericalZones.Four.Deletion	SphericalZones.Four.Frame.delete_narrowest	support	Deleting a narrowest wall cannot increase the total at the selected violation
+375–379	SphericalZones.Statements	SphericalZones.four_sign_bound	support	Signed reduction for four zones with the two-pair bound as a parameter
+380–391	SphericalZones.Nonplanar	SphericalZones.four_nonplanar	support	Four orthogonal poles can have active span of dimension four
+380–391	SphericalZones.LowRank	SphericalZones.circle_bound	support	The component inequality on the circle for arbitrary count
