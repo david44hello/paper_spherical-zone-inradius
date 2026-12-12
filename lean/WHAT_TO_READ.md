@@ -114,9 +114,32 @@ lake comparator --config=comparator.json
 lake comparator --paranoid --config=comparator.json
 ```
 
-Comparator compares Lean statements with their solutions. The mathematical
-interpretation of those statements is explained above. The separate
-`scripts/kernel_replay.sh` script requires the additional replay and export
-tools it lists. These are outside the basic build.
+Comparator compares the proofs with independently stated Lean propositions.
+The mathematical interpretation of those propositions is explained above.
+The separate `scripts/kernel_replay.sh` script requires the replay and
+export tools it lists. These are outside the basic build.
+
+## Verification results
+
+The Lean 4.35.0 project built from an empty project build directory using
+the pinned Mathlib dependencies. All 136 mapped declarations passed the
+axiom check. The native replay accepted 75 modules and confirmed that the
+remaining library module, the root, declares no constants. The export
+contained all 966 requested names and 38,302 declaration records including
+dependencies.
+
+All seven export checker runs passed. They used the default and paranoid
+Lean kernels, lean4lean, con-leche, con-ron, the bundled NanoDa and
+standalone NanoDa 0.4.32. The two NanoDa runs use the same implementation.
+Each reported zero type-checking errors and a formatting warning that it
+could not print the axiom list. Lean's dependency reports and the export
+inventory listed only the three standard axioms.
+
+Both comparison targets passed standard Comparator, Comparator with
+external NanoDa 0.4.32 and paranoid Comparator. For the separate NanoDa
+run, the configuration added an `external_kernels` entry mapping
+`nanoda` to the one-element list containing the executable path and set
+`enable_nanoda` to false. The other two runs used the supplied
+`comparator.json` unchanged.
 
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0. See [LICENSE](LICENSE).

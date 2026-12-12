@@ -90,7 +90,7 @@ tex_lines	module	declaration	role	claim
 222–240	SphericalZones.Four.Midpoint	SphericalZones.Four.radius_midpoint	support	Midpoint concavity on the live domain
 222–240	SphericalZones.Four.Midpoint	SphericalZones.Four.convex_liveDomain	support	The live width domain is convex
 222–240	SphericalZones.Four.Extreme	SphericalZones.Four.Selected.rigid	support	Rigidity at the squared-width maximizer
-222–240	SphericalZones.Four.Ghosts	SphericalZones.Four.Selected.four_ghost_pairs	support	Four ghost pairs at the chosen extremal minimum
+222–240	SphericalZones.Four.Ghosts	SphericalZones.Four.Selected.four_ghost_pairs	support	At least four ghost pairs at the chosen extremal minimum
 222–240	SphericalZones.EqualMidpoint	SphericalZones.midpoint_same_center	support	Equality with three separated supporting poles forces the centers to coincide
 222–240	SphericalZones.MinimumSix	SphericalZones.MinimumSix.live_change	support	At least three coordinates share each live sign's change
 222–240	SphericalZones.StableWidth	SphericalZones.MinimumSix.shift_shape	support	The remaining coordinate has zero change
@@ -125,7 +125,7 @@ tex_lines	module	declaration	role	claim
 294–308	SphericalZones.MatchingAngles	SphericalZones.MatchingAngles.weight_ratio	support	The ratio of complementary weight to weight is the indicated sine quotient
 294–308	SphericalZones.MatchingAngles	SphericalZones.MatchingAngles.inverse	support	Inverse formula for the three-matching matrix under the sine relation
 309–325	SphericalZones.Four.Slack	SphericalZones.Four.Frame.supported_restoration	support	A positive supported coefficient forces the strict restoration inequality
-326–352	SphericalZones.Four.Dominated	SphericalZones.Four.Frame.strict_multiplier	support	Strict multiplier for a trial improving the retained walls
+326–352	SphericalZones.Four.Dominated	SphericalZones.Four.Frame.strict_multiplier	support	Strict multiplier for a radial contact with three positive coefficients and one zero
 326–352	SphericalZones.Four.Narrow	SphericalZones.Four.SplitData.multiplier	support	Scalar reconstruction of the multiplier bound
 353–374	SphericalZones.Four.Narrow	SphericalZones.Four.narrow_excess	support	The narrowest-wall excess is nonpositive
 353–374	SphericalZones.Companions	SphericalZones.narrow_partner_tight	support	Lemma 7.1, the partner of a narrowest wall is tight
