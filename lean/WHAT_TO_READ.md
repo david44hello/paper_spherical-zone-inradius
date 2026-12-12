@@ -10,8 +10,8 @@ balls contained in it, with zero included.
 The common conclusion `componentBound` first asserts finiteness. It then
 gives an inequality for every finite set listing the components exactly
 once. This handles a covering and ensures that the finite-sum assertion
-has an instance. Both hypotheses use unit poles and positive half-widths
-at most π/2 in ambient dimension at least two.
+has an instance. Both theorems assume at least one zone, unit poles and
+positive half-widths at most π/2 in ambient dimension at least two.
 
 | Theorem in SphericalZones | Additional hypothesis |
 |---|---|
@@ -34,7 +34,7 @@ containment of an open ball. [Bridge](SphericalZones/Bridge.lean) relates
 the finite image of the live signs to the sum over components.
 [Antipodes](SphericalZones/Antipodes.lean) also proves equality for one zone.
 
-## Any number of zones with at most two pairs
+## Any positive number of zones with at most two pairs
 
 [SignedSums](SphericalZones/SignedSums.lean) and [Merge](SphericalZones/Merge.lean)
 implement the merging argument. A minimal strict violation combines at
@@ -125,8 +125,8 @@ The Lean 4.35.0 project built from an empty project build directory using
 the pinned Mathlib dependencies. All 136 mapped declarations passed the
 axiom check. The native replay accepted 75 modules and confirmed that the
 remaining library module, the root, declares no constants. The export
-contained all 966 requested names and 38,302 declaration records including
-dependencies.
+covered all 966 requested name entries (957 distinct names) and contained
+38,302 declaration records including dependencies.
 
 All seven export checker runs passed. They used the default and paranoid
 Lean kernels, lean4lean, con-leche, con-ron, the bundled NanoDa and
