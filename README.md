@@ -1,17 +1,24 @@
 # The spherical zone–inradius conjecture holds for up to four zones
 
-Dave Goel · [ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943)
+**Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v2` (December 20, 2026 UTC; mathematics unchanged, Palomar registry and Lean 4 formalization links added)  
+**Preprint (Hexagon Math):** [hexagonmath.org/2612.01316](https://hexagonmath.org/2612.01316)  
+**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25108766](https://doi.org/10.5281/zenodo.25108766) (v1: [10.5281/zenodo.25108767](https://doi.org/10.5281/zenodo.25108767))  
+**Palomar Registry:** [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)  
+**Lean 4 Formalization:** [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01)
 
-[Read the paper](Goel_Spherical_Zone_Inradius.pdf) · [LaTeX source](Goel_Spherical_Zone_Inradius.tex)
+[v2 Preprint PDF](paper/Goel_Spherical_Zone_Inradius_v2.pdf) · [v2 LaTeX source](paper/Goel_Spherical_Zone_Inradius_v2.tex)
 
 ## Abstract
 
-If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone–inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone.
+If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone–inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone. These results are verified in Lean.
 
-## Build
+## Contents
 
-Run `latexmk -pdf Goel_Spherical_Zone_Inradius.tex` with a TeX installation that includes AMS-LaTeX and TikZ. The figures are drawn in the source.
+- `paper/Goel_Spherical_Zone_Inradius_v2.pdf` — Version `v2` preprint PDF (13 pages, US Letter).
+- `paper/Goel_Spherical_Zone_Inradius_v2.tex` — Complete standalone comment-free LaTeX source for version `v2`.
+- Lean 4 formalization preserved verbatim at tag [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01) (registered at [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)).
 
 ## Rights
 
-All rights reserved.
+All rights reserved for the preprint PDF and LaTeX source. The Lean 4 formalization at tag `v2.01` carries its own open-source license.

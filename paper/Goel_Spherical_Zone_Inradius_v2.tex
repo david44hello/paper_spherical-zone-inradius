@@ -1,9 +1,11 @@
 \documentclass[11pt,reqno]{amsart}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,array,tikz,placeins}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,array,tikz,placeins,enumitem}
 \usetikzlibrary{patterns}
 \usepackage[margin=1in]{geometry}
 \usepackage[colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=black]{hyperref}
+\dimen\footins=9.2in
+\skip\footins=6pt plus 4pt minus 2pt
 \hypersetup{pdftitle={The spherical zone-inradius conjecture holds for up to four zones},pdfauthor={Dave Goel}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{conjecture}[theorem]{Conjecture}
@@ -19,12 +21,21 @@
 \begin{document}
 \maketitle
 \begin{center}
-\vspace{-.8\baselineskip}
-\footnotesize First version: December 11, 2026. This version: December 11, 2026.
+\vspace{-.9\baselineskip}
+\footnotesize $\vphantom{1}$\href{https://doi.org/10.5281/zenodo.25108767}{First version: December 11, 2026.}\footnotemark[1]\quad This version: December 20, 2026.
 \end{center}
+\vspace{-.4\baselineskip}
 \begin{abstract}
-If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone--inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone.
+If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone--inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone. These results are verified in Lean.\footnotemark[2]
 \end{abstract}
+\footnotetext[1]{Public chronology (UTC):
+\begin{itemize}[leftmargin=1.0em,topsep=0pt,itemsep=0pt,parsep=0pt]
+\raggedright
+\item \textbf{2026-12-12, 00:02 UTC (\texttt{v1.00}, GitHub):} \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v1.00}
+\item \textbf{2026-12-12, 00:07 UTC (\texttt{v1.00}, Zenodo):} \href{https://doi.org/10.5281/zenodo.25108767}{doi:10.5281/zenodo.25108767} (latest at \href{https://doi.org/10.5281/zenodo.25108766}{doi:10.5281/zenodo.25108766} and Hexagon \url{https://hexagonmath.org/2612.01316} with \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/timestamps}{timestamp proofs} on GitHub).
+\end{itemize}}
+\footnotetext[2]{We verify in Lean both ranges of our spherical zone--inradius inequality (up to four zones, and any number of zones with at most two antipodal pairs of complementary components). Verified in Lean~4 from Lean's three standard axioms alone, checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1} with Lean source at \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01/lean} --- Details: both ranges of Theorem~\ref{thm:main} are verified unconditionally; the general conjecture remains open.}
+\setcounter{footnote}{2}
 
 \section{Introduction}
 A single equatorial band of angular width $2\beta$ leaves two polar caps when $0<\beta<\pi/2$. Each cap has angular radius $\pi/2-\beta$, so the width and the two radii add up to exactly $\pi$. With several bands the remaining regions can have quite different shapes. If we inscribe a largest cap in each remaining region, do their radii sum to at least the difference between $\pi$ and the total width? We call this the \emph{zone--inradius conjecture}. We follow the formulation in the 2024 survey of Bezdek and L\'angi \cite[\S2.3, Conjecture~2]{BL}.\footnote{Polyanskii's March 2021 preprint \cite[p.~5]{P} credits Maxim Didid just before \href{https://arxiv.org/pdf/2006.02192v2\#page=5}{Conjecture~8}. A single zone violates the printed bound $2\pi$ for the full widths plus all component inradii. The survey gives the sharp bound $\pi$.}
@@ -39,7 +50,6 @@ For arbitrary $n\ge1$, the same inequality holds whenever $m\le2$.
 \end{theorem}
 Doubling \eqref{eq:bound} adds the full widths and the inradii of \emph{all} complementary components, with lower bound $\pi$. The sum over components is zero for a covering. In this case \eqref{eq:bound} is the zone theorem of Jiang and Polyanskii \cite{JP}, answering a question of Fejes T\'oth \cite{FT}. For one antipodal pair, Polyanskii's enclosure theorem \cite[Theorem~5]{P} puts all zones inside a single zone of half-width $\sum_i\beta_i$ whenever that sum is less than $L$. Its two polar caps lie in distinct complementary components, giving \eqref{eq:bound}. Figure~\ref{fig:scope} and Table~\ref{tab:scope} show the two extensions. At zero width the closed chambers cover the sphere. For $d\ge3$ the inradii of all these chambers sum to at least $\pi$ by Bezdek and Schneider \cite{BS}. On the circle the sum is $\pi$, half the circumference.
 
-\clearpage
 \begin{figure}[t]
 \centering
 \begin{tikzpicture}[x=.87cm,y=.53cm,font=\small]
@@ -390,7 +400,7 @@ Let $n\ge5$ zones of half-widths $0<\beta_i\le\pi/2$ on $S^{d-1}$, $d\ge3$, leav
 Which parts of the deletion argument survive when the zero-clearance centers no longer form a tetrahedron? A different approach is suggested by the proof of Lemma~\ref{lem:opening}. Starting with three complementary pairs, after merging we have at most three pairs of active centers, so their span has dimension at most three. Can an estimate for the spherical facets of the ball intersection $K$ replace the planar turning-angle identity?
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, steered by the author in a continuous critical dialogue, variously with Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness. Additionally, this work has been verified through multi-kernel machine-checked formalization (Lean 4, Comparator, and nanoda; registered on Palomar).
 
 \begin{thebibliography}{9}
 \bibitem{BL} K.~Bezdek and Z.~L\'angi, \emph{On separability in discrete geometry}, \href{https://arxiv.org/abs/2407.20169v2}{arXiv:2407.20169v2} (2024, revised 12 January 2025).
