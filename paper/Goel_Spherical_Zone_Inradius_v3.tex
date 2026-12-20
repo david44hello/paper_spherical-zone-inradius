@@ -18,8 +18,11 @@
 \date{}
 \subjclass[2020]{Primary 52C17, 52C35}
 \keywords{spherical zone, spherical covering, inradius, great sphere}
+\usepackage{xurl}
+\urlstyle{same}
 \begin{document}
 \maketitle
+\thispagestyle{empty}
 \begin{center}
 \vspace{-.9\baselineskip}
 \footnotesize $\vphantom{1}$\href{https://doi.org/10.5281/zenodo.25108767}{First version: December 11, 2026.}\footnotemark[1]\quad This version: December 20, 2026.
@@ -28,13 +31,13 @@
 \begin{abstract}
 If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone--inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone. These results are verified in Lean.\footnotemark[2]
 \end{abstract}
-\footnotetext[1]{Public chronology (UTC):
-\begin{itemize}[leftmargin=1.0em,topsep=0pt,itemsep=0pt,parsep=0pt]
-\raggedright
-\item \textbf{2026-12-12, 00:02 UTC (\texttt{v1.00}, GitHub):} \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v1.00}
-\item \textbf{2026-12-12, 00:07 UTC (\texttt{v1.00}, Zenodo):} \href{https://doi.org/10.5281/zenodo.25108767}{doi:10.5281/zenodo.25108767} (latest at \href{https://doi.org/10.5281/zenodo.25108766}{doi:10.5281/zenodo.25108766} and Hexagon \url{https://hexagonmath.org/2612.01316} with \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/timestamps}{timestamp proofs} on GitHub).
+\footnotetext[1]{\raggedright Public chronology (all times UTC; \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-12, 00:07 UTC} --- v1.00 (Zenodo / DataCite DOI \& Hexagon \href{https://hexagonmath.org/2612.01316}{2612.01316}): Registered \href{https://doi.org/10.5281/zenodo.25108767}{doi:10.5281/zenodo.25108767} (latest at \href{https://doi.org/10.5281/zenodo.25108766}{doi:10.5281/zenodo.25108766}; GitHub tag \texttt{v1.00} at 00:02 UTC).
+\item \textbf{2026-12-20, 12:47 UTC} --- v2 (Zenodo \href{https://doi.org/10.5281/zenodo.25450883}{doi:10.5281/zenodo.25450883} \& GitHub tag \texttt{v2}): Added verified Lean~4 formalization (proof and registry anchored on tag \texttt{v2.01}).
+\item \textbf{2026-12-20, 16:54 UTC} --- v3 (this version; Zenodo draft reserved; front-page wording standardized, mathematics and formalization unchanged): Zenodo \href{https://doi.org/10.5281/zenodo.25457790}{doi:10.5281/zenodo.25457790} and GitHub \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v3}
 \end{itemize}}
-\footnotetext[2]{We verify in Lean both ranges of our spherical zone--inradius inequality (up to four zones, and any number of zones with at most two antipodal pairs of complementary components). Verified in Lean~4 from Lean's three standard axioms alone, checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1} with Lean source at \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01/lean} --- Details: both ranges of Theorem~\ref{thm:main} are verified unconditionally; the general conjecture remains open.}
+\footnotetext[2]{\raggedright These results are verified in Lean 4 using only Lean's three standard axioms, checked with lake comparator using nanoda 0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1} (covering both proved ranges of Theorem~1.1 on tag \texttt{v2.01}). Lean source: \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01/lean} Details: Both compared and Palomar-registered declarations on tag \texttt{v2.01} prove Theorem~1.1 unconditionally from Lean's three standard axioms alone with zero custom axioms for ambient dimension $d \ge 2$, unit poles, and positive half-widths at most $\pi/2$---both for $1 \le n \le 4$ zones and for arbitrary $n \ge 1$ with at most two antipodal pairs of complementary components (doubling to full widths and all component inradii); the general conjecture remains open.}
 \setcounter{footnote}{2}
 
 \section{Introduction}
