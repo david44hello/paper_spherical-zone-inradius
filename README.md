@@ -1,22 +1,28 @@
 # The spherical zone–inradius conjecture holds for up to four zones
 
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v3` (December 20, 2026 UTC; front-page Lean verification wording and chronology standardized, mathematics and Lean 4 formalization unchanged)  
+**Version:** v4  
+**Permanent record:** https://mathpreprints.org/FOFXB.UUZFX  
+**Preprint (Zenodo, v4):** https://doi.org/10.5281/zenodo.25536390  
 **Preprint (Hexagon Math):** [hexagonmath.org/2612.01316](https://hexagonmath.org/2612.01316)  
-**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25108766](https://doi.org/10.5281/zenodo.25108766) (v1: [10.5281/zenodo.25108767](https://doi.org/10.5281/zenodo.25108767), v3: [10.5281/zenodo.25457790](https://doi.org/10.5281/zenodo.25457790))  
+**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25108766](https://doi.org/10.5281/zenodo.25108766) (v1: [10.5281/zenodo.25108767](https://doi.org/10.5281/zenodo.25108767), v3: [10.5281/zenodo.25457790](https://doi.org/10.5281/zenodo.25457790), v4: [10.5281/zenodo.25536390](https://doi.org/10.5281/zenodo.25536390))  
 **Palomar Registry:** [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)  
 **Lean 4 Formalization:** [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01)
 
-[v3 Preprint PDF](paper/Goel_Spherical_Zone_Inradius_v3.pdf) · [v3 LaTeX source](paper/Goel_Spherical_Zone_Inradius_v3.tex)
+[v4 Preprint PDF](paper/Goel_Spherical_Zone_Inradius_v4.pdf) · [v4 LaTeX source](paper/Goel_Spherical_Zone_Inradius_v4.tex)
 
 ## Abstract
 
-If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone–inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone. These results are verified in Lean.
+If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone–inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone.
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01/lean (checked with `lake comparator` using `nanoda` 0.4.32; registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1 ). All 2 checked statements (Theorem 1.1 for up to four zones, and Theorem 1.1 for any number of zones with at most two antipodal pairs of components, both stated in the doubled form, with full widths and the inradii of all components) are proved unconditionally using only Lean's three standard axioms.
 
 ## Contents
 
-- `paper/Goel_Spherical_Zone_Inradius_v3.pdf` — Version `v3` preprint PDF (13 pages, US Letter).
-- `paper/Goel_Spherical_Zone_Inradius_v3.tex` — Complete standalone comment-free LaTeX source for version `v3`.
+- `paper/Goel_Spherical_Zone_Inradius_v4.pdf` — Version `v4` preprint PDF (13 pages, US Letter).
+- `paper/Goel_Spherical_Zone_Inradius_v4.tex` — Complete standalone comment-free LaTeX source for version `v4`.
 - Lean 4 formalization preserved verbatim at tag [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01) (registered at [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)).
 
 ## Rights
@@ -28,8 +34,8 @@ All rights reserved for the preprint PDF and LaTeX source. The Lean 4 formalizat
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v2`** — [`timestamps/v2/TIMESTAMP_PROOF.md`](timestamps/v2/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v2/SHA256SUMS.txt`](timestamps/v2/SHA256SUMS.txt) (97 files: PDF, source archive, lean/) | RFC 3161 (DigiCert): `2026-12-20 12:48:30 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #980928** (`2026-12-20 12:57:57 UTC`)
-- **`v3`** — [`timestamps/v3/TIMESTAMP_PROOF.md`](timestamps/v3/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v3/SHA256SUMS.txt`](timestamps/v3/SHA256SUMS.txt) (98 files: PDF, source archive, lean/) | RFC 3161 (DigiCert): `2026-12-20 17:23:40 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #980959** (`2026-12-20 17:44:32 UTC`)
+- **`v2`** — [`timestamps/v2/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/main/timestamps/v2/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v2/SHA256SUMS.txt`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/main/timestamps/v2/SHA256SUMS.txt) (97 files: PDF, source archive, lean/) | RFC 3161 (DigiCert): `2026-12-20 12:48:30 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #980928** (`2026-12-20 12:57:57 UTC`)
+- **`v3`** — [`timestamps/v3/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/main/timestamps/v3/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v3/SHA256SUMS.txt`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/main/timestamps/v3/SHA256SUMS.txt) (98 files: PDF, source archive, lean/) | RFC 3161 (DigiCert): `2026-12-20 17:23:40 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #980959** (`2026-12-20 17:44:32 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
