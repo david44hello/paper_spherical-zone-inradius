@@ -1,15 +1,15 @@
 # The spherical zone–inradius conjecture holds for up to four zones
 
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** v4  
+**Version:** v5  
 **Permanent record:** https://mathpreprints.org/FOFXB.UUZFX  
-**Preprint (Zenodo, v4):** https://doi.org/10.5281/zenodo.25536390  
+**Preprint (Zenodo, v5):** https://doi.org/10.5281/zenodo.25550900  
 **Preprint (Hexagon Math):** [hexagonmath.org/2612.01316](https://hexagonmath.org/2612.01316)  
-**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25108766](https://doi.org/10.5281/zenodo.25108766) (v1: [10.5281/zenodo.25108767](https://doi.org/10.5281/zenodo.25108767), v3: [10.5281/zenodo.25457790](https://doi.org/10.5281/zenodo.25457790), v4: [10.5281/zenodo.25536390](https://doi.org/10.5281/zenodo.25536390))  
+**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25108766](https://doi.org/10.5281/zenodo.25108766) (v1: [10.5281/zenodo.25108767](https://doi.org/10.5281/zenodo.25108767), v3: [10.5281/zenodo.25457790](https://doi.org/10.5281/zenodo.25457790), v4: [10.5281/zenodo.25536390](https://doi.org/10.5281/zenodo.25536390), v5: [10.5281/zenodo.25550900](https://doi.org/10.5281/zenodo.25550900))  
 **Palomar Registry:** [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)  
 **Lean 4 Formalization:** [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01)
 
-[v4 Preprint PDF](paper/Goel_Spherical_Zone_Inradius_v4.pdf) · [v4 LaTeX source](paper/Goel_Spherical_Zone_Inradius_v4.tex)
+[v5 Preprint PDF](paper/Goel_Spherical_Zone_Inradius_v5.pdf) · [v5 LaTeX source](paper/Goel_Spherical_Zone_Inradius_v5.tex)
 
 ## Abstract
 
@@ -21,8 +21,8 @@ Lean 4 source: https://github.com/david44hello/paper_spherical-zone-inradius/tre
 
 ## Contents
 
-- `paper/Goel_Spherical_Zone_Inradius_v4.pdf` — Version `v4` preprint PDF (13 pages, US Letter).
-- `paper/Goel_Spherical_Zone_Inradius_v4.tex` — Complete standalone comment-free LaTeX source for version `v4`.
+- `paper/Goel_Spherical_Zone_Inradius_v5.pdf` — Version `v5` preprint PDF (13 pages, US Letter).
+- `paper/Goel_Spherical_Zone_Inradius_v5.tex` — Complete standalone comment-free LaTeX source for version `v5`.
 - Lean 4 formalization preserved verbatim at tag [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01) (registered at [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)).
 
 ## Rights
