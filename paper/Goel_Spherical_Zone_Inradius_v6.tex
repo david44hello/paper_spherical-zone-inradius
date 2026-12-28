@@ -25,19 +25,23 @@
 \thispagestyle{empty}
 \begin{center}
 \vspace{-.9\baselineskip}
-\footnotesize $\vphantom{1}$\href{https://doi.org/10.5281/zenodo.25108767}{First version: December 11, 2026.}\footnotemark[1]\quad This version: December 20, 2026.
+\footnotesize $\vphantom{1}$\href{https://doi.org/10.5281/zenodo.25108767}{December 11, 2026}\footnotemark[1] \textperiodcentered{} \href{https://mathpreprints.org/FOFXB.UUZFX}{mathpreprints.org/FOFXB.UUZFX}
 \end{center}
 \vspace{-.4\baselineskip}
 \begin{abstract}
-If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone--inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone. These results are verified in Lean.\footnotemark[2]
+If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone--inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone.\footnotemark[2]
 \end{abstract}
-\footnotetext[1]{\raggedright Public chronology (all times UTC; \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/timestamps}{timestamp proofs} on GitHub):
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/timestamps}{timestamp proofs} on GitHub):
 \begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
-\item \textbf{2026-12-12, 00:07 UTC} --- v1.00 (Zenodo / DataCite DOI \& Hexagon \href{https://hexagonmath.org/2612.01316}{2612.01316}): Registered \href{https://doi.org/10.5281/zenodo.25108767}{doi:10.5281/zenodo.25108767} (latest at \href{https://doi.org/10.5281/zenodo.25108766}{doi:10.5281/zenodo.25108766}; GitHub tag \texttt{v1.00} at 00:02 UTC).
-\item \textbf{2026-12-20, 12:47 UTC} --- v2 (Zenodo \href{https://doi.org/10.5281/zenodo.25450883}{doi:10.5281/zenodo.25450883} \& GitHub tag \texttt{v2}): Added verified Lean~4 formalization (proof and registry anchored on tag \texttt{v2.01}).
-\item \textbf{2026-12-20, 16:54 UTC} --- v3 (this version; Zenodo draft reserved; front-page wording standardized, mathematics and formalization unchanged): Zenodo \href{https://doi.org/10.5281/zenodo.25457790}{doi:10.5281/zenodo.25457790} and GitHub \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v3}
+\item \textbf{2026-12-12, 00:07 UTC} --- This paper, v1.00: \href{https://doi.org/10.5281/zenodo.25108767}{doi:10.5281/zenodo.25108767} (latest \href{https://doi.org/10.5281/zenodo.25108766}{25108766}) $\cdot$ \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v1.00}{GitHub v1.00} $\cdot$ \href{https://hexagonmath.org/2612.01316}{Hexagon 2612.01316}
+\item \textbf{2026-12-20, 12:47 UTC} --- This paper, v2: \href{https://doi.org/10.5281/zenodo.25450883}{doi:10.5281/zenodo.25450883} $\cdot$ \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2}{GitHub v2}
+\item \textbf{2026-12-20, 17:23 UTC} --- This paper, v3: \href{https://doi.org/10.5281/zenodo.25457790}{doi:10.5281/zenodo.25457790} $\cdot$ \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v3}{GitHub v3}
+\item \textbf{2026-12-22, 17:09 UTC} --- This paper, v4: \href{https://doi.org/10.5281/zenodo.25536390}{doi:10.5281/zenodo.25536390} $\cdot$ \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v4}{GitHub v4}
+\item \textbf{2026-12-23, 03:42 UTC} --- This paper, v5: \href{https://doi.org/10.5281/zenodo.25550900}{doi:10.5281/zenodo.25550900} $\cdot$ \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v5}{GitHub v5}
+\item \textbf{2026-12-27, 18:50 UTC} --- Ian D'Ambrosio, \href{https://zenodo.org/records/25695255}{zenodo.25695255} $\cdot$ \href{https://hexagonmath.org/2612.09548}{Hexagon 2612.09548}
+\item \textbf{2026-12-28, 02:30 UTC} --- This paper, v6: \href{https://doi.org/10.5281/zenodo.25702803}{doi:10.5281/zenodo.25702803} $\cdot$ \href{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v6}{GitHub v6}
 \end{itemize}}
-\footnotetext[2]{\raggedright These results are verified in Lean 4 using only Lean's three standard axioms, checked with lake comparator using nanoda 0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1} (covering both proved ranges of Theorem~1.1 on tag \texttt{v2.01}). Lean source: \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01/lean} Details: Both compared and Palomar-registered declarations on tag \texttt{v2.01} prove Theorem~1.1 unconditionally from Lean's three standard axioms alone with zero custom axioms for ambient dimension $d \ge 2$, unit poles, and positive half-widths at most $\pi/2$---both for $1 \le n \le 4$ zones and for arbitrary $n \ge 1$ with at most two antipodal pairs of complementary components (doubling to full widths and all component inradii); the general conjecture remains open.}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/lean}}
 \setcounter{footnote}{2}
 
 \section{Introduction}
@@ -97,6 +101,8 @@ With two pairs, the four component inradii sum to at least the deficit in the fu
 Section~\ref{sec:part1} settles the case of at most two pairs by following the outward normals around an intersection of disks. In Section~\ref{sec:selection} we increase every half-width by the same amount. Each surviving inradius decreases by that amount. At a hypothetical violating minimum chosen with the fewest surviving pairs, this forces fewer pairs than zones. It settles the three-zone case and leaves only four zones with three pairs.
 
 Section~\ref{sec:part2} excludes four independent poles. On $S^2$ four further antipodal pairs of chambers shrink to points when contact with the zone boundaries is allowed. In Section~\ref{sec:part3} we choose one point from each pair to form a tetrahedron. Sections~\ref{sec:part4} and~\ref{sec:part5} show that a narrowest zone is slack at two of the three surviving inballs. Deleting that zone reduces the problem to three zones.
+
+After our first version appeared on Zenodo (see Footnote~1 for the dates), Ian D'Ambrosio posted a preprint~\cite{DAmbrosio} proving the spherical zone--inradius conjecture in full and characterizing all cases of equality. Our initial version proved the four-zone and two-pair cases and introduced the patch description and inball cut used in his proof, while his later preprint extends the inequality to arbitrary numbers of zones and characterizes equality. Specifically, Theorem~A of~\cite{DAmbrosio} proves the inequality for every $n\ge1$ and arbitrary half-widths $0\le\beta_i\le\pi/2$, and Theorem~B characterizes all cases of equality, including zones of width zero. In~\cite[Section~2]{DAmbrosio}, D'Ambrosio follows Section~\ref{sec:part1} of this paper for signed replacement and the patch description, and in~\cite[Section~6]{DAmbrosio} he uses the zero-width case of Lemma~\ref{lem:cut}. In place of the additive widening of Section~\ref{sec:selection}, he dilates the half-widths proportionally and combines a wall-speed estimate with the spherical covering theorem of Bezdek and Schneider~\cite{BS}.
 
 \section{Cells, cuts, and the case of at most two live pairs}\label{sec:part1}
 
@@ -403,11 +409,12 @@ Let $n\ge5$ zones of half-widths $0<\beta_i\le\pi/2$ on $S^{d-1}$, $d\ge3$, leav
 Which parts of the deletion argument survive when the zero-clearance centers no longer form a tetrahedron? A different approach is suggested by the proof of Lemma~\ref{lem:opening}. Starting with three complementary pairs, after merging we have at most three pairs of active centers, so their span has dimension at most three. Can an estimate for the spherical facets of the ball intersection $K$ replace the planar turning-angle identity?
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness. Additionally, this work has been verified through multi-kernel machine-checked formalization (Lean 4, Comparator, and nanoda; registered on Palomar).
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 \begin{thebibliography}{9}
 \bibitem{BL} K.~Bezdek and Z.~L\'angi, \emph{On separability in discrete geometry}, \href{https://arxiv.org/abs/2407.20169v2}{arXiv:2407.20169v2} (2024, revised 12 January 2025).
 \bibitem{BS} K.~Bezdek and R.~Schneider, \emph{Covering large balls with convex sets in spherical space}, Beitr\"age Algebra Geom. \textbf{51} (2010), 229--235. \href{https://arxiv.org/abs/1110.4316}{arXiv:1110.4316}
+\bibitem{DAmbrosio} I.~D'Ambrosio, \emph{The spherical zone--inradius conjecture for arbitrary widths and its equality cases}, preprint (27 December 2026). \href{https://zenodo.org/records/25695255}{Zenodo 25695255} and \href{https://hexagonmath.org/2612.09548}{Hexagon 2612.09548}
 \bibitem{FT} L.~Fejes T\'oth, \emph{Exploring a planet}, Amer. Math. Monthly \textbf{80} (1973), 1043--1044.
 \bibitem{JP} Z.~Jiang and A.~Polyanskii, \emph{Proof of L\'aszl\'o Fejes T\'oth's zone conjecture}, Geom. Funct. Anal. \textbf{27} (2017), 1367--1377. \href{https://arxiv.org/abs/1703.10550}{arXiv:1703.10550}
 \bibitem{P} A.~Polyanskii, \emph{A cap covering theorem}, \href{https://arxiv.org/abs/2006.02192v2}{arXiv:2006.02192v2} (1 March 2021). Numbering follows this preprint. Journal version, Combinatorica \textbf{41} (2021), 695--702.

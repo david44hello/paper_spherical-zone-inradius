@@ -1,15 +1,11 @@
 # The spherical zone–inradius conjecture holds for up to four zones
 
-**Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** v5  
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v6` (2026-12-28)  
 **Permanent record:** https://mathpreprints.org/FOFXB.UUZFX  
-**Preprint (Zenodo, v5):** https://doi.org/10.5281/zenodo.25550900  
-**Preprint (Hexagon Math):** [hexagonmath.org/2612.01316](https://hexagonmath.org/2612.01316)  
-**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25108766](https://doi.org/10.5281/zenodo.25108766) (v1: [10.5281/zenodo.25108767](https://doi.org/10.5281/zenodo.25108767), v3: [10.5281/zenodo.25457790](https://doi.org/10.5281/zenodo.25457790), v4: [10.5281/zenodo.25536390](https://doi.org/10.5281/zenodo.25536390), v5: [10.5281/zenodo.25550900](https://doi.org/10.5281/zenodo.25550900))  
-**Palomar Registry:** [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)  
-**Lean 4 Formalization:** [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01)
-
-[v5 Preprint PDF](paper/Goel_Spherical_Zone_Inradius_v5.pdf) · [v5 LaTeX source](paper/Goel_Spherical_Zone_Inradius_v5.tex)
+**Preprint (Zenodo, v6):** https://doi.org/10.5281/zenodo.25702803  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25108766  
+**Hexagon Math:** https://hexagonmath.org/2612.01316
 
 ## Abstract
 
@@ -17,17 +13,21 @@ If equatorial zones cover the unit sphere, the sum of their angular widths is at
 
 ## Lean 4 Verification
 
-Lean 4 source: https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01/lean (checked with `lake comparator` using `nanoda` 0.4.32; registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1 ). All 2 checked statements (Theorem 1.1 for up to four zones, and Theorem 1.1 for any number of zones with at most two antipodal pairs of components, both stated in the doubled form, with full widths and the inradii of all components) are proved unconditionally using only Lean's three standard axioms.
+Lean 4 source: https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/lean
 
 ## Contents
 
-- `paper/Goel_Spherical_Zone_Inradius_v5.pdf` — Version `v5` preprint PDF (13 pages, US Letter).
-- `paper/Goel_Spherical_Zone_Inradius_v5.tex` — Complete standalone comment-free LaTeX source for version `v5`.
-- Lean 4 formalization preserved verbatim at tag [`v2.01`](https://github.com/david44hello/paper_spherical-zone-inradius/tree/v2.01) (registered at [`PALOMAR-2026-12-14-000031`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031&version=1)).
+- `paper/Goel_Spherical_Zone_Inradius_v6.pdf`: the paper (v6, 13 pages).
+- `paper/Goel_Spherical_Zone_Inradius_v6.tex`: its LaTeX source.
+- `lean/`: the Lean 4 formalization.
+- `SHA256SUMS`: checksums of the files.
 
-## Rights
+Earlier versions remain available at their tags.
 
-All rights reserved for the preprint PDF and LaTeX source. The Lean 4 formalization at tag `v2.01` carries its own open-source license.
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now. All rights reserved.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
